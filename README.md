@@ -1,48 +1,44 @@
-# Hi, I'm Husain 👋
+# Hi, I'm Husain
 
-I'm currently spending more time learning and building around AI, machine learning, and intelligent systems.
+In 2002 I slept through Argentina's opening match at the World Cup and had no way of finding the score as it happened. So I built a rough little HTML page and updated it myself while I watched the games that followed. I have been taking systems apart to see how they work ever since.
 
-This GitHub is mainly where I keep my university work, personal experiments, small projects, and anything I build while trying to understand things properly.
+I live in London and lead product in insurance technology, where a wrong answer costs somebody money and "the system said so" is never a good enough reason. I am also studying artificial intelligence, properly this time, from the maths up.
+
+## The question I keep coming back to
+
+How do you build an AI system that can show where its answer came from?
+
+A citation tells you where to look. It does not tell you whether the source supports the claim, what was left out, or how sure anyone should be. I wrote down where I have got to so far in [AI Traceability: The Gap Between Answer and Trust](https://www.husainalghasra.com/research-seeds/ai-traceability-the-gap-between-answer-and-trust/). I do not have the answer yet.
 
 ## What I'm interested in
 
-* Artificial Intelligence
-* Machine Learning
-* Intelligent agents
-* Human-computer interaction
-* Knowledge systems
-* Explainable and trustworthy AI
-* Turning ideas into small working prototypes
+* **Trustworthy AI:** traceability, explainability, and what happens between the evidence and the answer
+* **Agents:** what they should do alone, and what should stay with a person
+* **Knowledge systems:** knowledge graphs, retrieval, and notes that both people and machines can use
+* **Human-AI collaboration:** tools that help someone make a better decision and still leave it theirs
+* **Machine learning from the ground up:** building the small version by hand before trusting the big one
 
-## What you'll probably find here
+## What I'm working on
 
-A mix of things, including:
+* A personal knowledge base in plain Markdown and Git, where notes carry their sources and dates, and AI agents work from the same notes I do
+* [husainalghasra.com](https://www.husainalghasra.com), my public notebook, with a map of how the ideas connect
+* [Curio Synapse](https://curiosynapse.com), where the harder ideas in science and technology get turned into lessons
 
-* Uni projects
-* AI and ML exercises
-* Personal experiments
-* Small tools
-* Notes that turned into code
-* Projects I started because I got curious about something
+## Some things I've written
 
-## Current focus
+* [He Asked for Water. His Son Threw Him in the Sea. This is an AI Problem.](https://www.husainalghasra.com/essays/he-asked-for-water/) On how hard it is to say what you want.
+* [The Off-Switch and the Objective](https://www.husainalghasra.com/essays/the-off-switch-and-the-objective/) On what shutting a model down does and does not control.
+* [Memorising Is Not Learning](https://www.husainalghasra.com/notes/memorising-is-not-learning/) On models that fit every point and still get it wrong.
+* [Finding the Needle](https://www.husainalghasra.com/notes/finding-the-needle/) On how search decides what you see first.
 
-At the moment, I'm trying to build a stronger foundation in AI and ML, not just by reading about them, but by actually building things, testing ideas, and learning from the messy parts.
+## What you'll find on this GitHub
 
-I’m also interested in how AI changes the way people work, think, learn, and make decisions.
+University work, experiments, small tools, and notes that turned into code. Some of it is rough. I would rather leave the working visible than tidy it away.
 
 ## Elsewhere
 
-* Website: [husainalghasra.com](https://husainalghasra.com)
-* Curio Synapse: [curiosynapse.com](https://curiosynapse.com)
-* LinkedIn: [linkedin.com/in/halghasra](https://linkedin.com/in/halghasra)
+[Website](https://www.husainalghasra.com) · [Curio Synapse](https://curiosynapse.com) · [LinkedIn](https://linkedin.com/in/halghasra) · [X](https://x.com/husainalghasra)
 
 ---
 
-Mostly learning, building, breaking things, and trying to understand why they work.
-
-
-<!---
-halghasra/halghasra is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+The future belongs to the curious.
